@@ -4,21 +4,22 @@ Root komento: Su -
 
 The pwd (print working directory) command tells you what directory you're currently in. From there, the ls (list) command shows you what's in that (or any other) directory:
 
-`$ pwd
-<br> /home/seth
-<br>$ ls
-<br>.
-<br>..
-<br>bin
-<br>Desktop
-<br>despacer.sh
-<br>documentation.zip
-<br>Documents
-<br>Music
-<br>people
-<br>Pictures
-<br>Public ''`
-
+```
+$ pwd
+ /home/seth
+$ ls
+.
+..
+bin
+Desktop
+despacer.sh
+documentation.zip
+Documents
+Music
+people
+Pictures
+Public ''
+```
 
 To open—or enter—a folder on the command line, use the cd (change directory) command as follows:
 
