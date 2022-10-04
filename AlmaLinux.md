@@ -1,4 +1,5 @@
 Root komento: Su -
+Kotihakemisto: cd
 
 
 
