@@ -1,5 +1,5 @@
-Root komento: Su -
-Kotihakemisto: cd
+# Root komento: Su -
+# Kotihakemisto: cd
 
 
 
