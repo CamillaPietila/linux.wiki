@@ -1,4 +1,4 @@
- Root komento: Su -
+ Root komento: su -
 <br> Kotihakemisto/siirtymä?: cd
 <br> Lista: ls
 
