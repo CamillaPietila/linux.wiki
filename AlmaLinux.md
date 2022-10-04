@@ -22,14 +22,14 @@ Public ''
 ```
 
 To open—or enter—a folder on the command line, use the cd (change directory) command as follows:
-
-`$ pwd`
-`/home/seth`
-`$ cd bin`
-`$ pwd`
-`/home/seth/bin`
-`$ ls`
-`crossfade.sh`
-`fop`
-`normy.sh`
-
+```
+$ pwd
+/home/seth
+$ cd bin
+$ pwd
+/home/seth/bin
+$ ls
+crossfade.sh
+fop
+normy.sh
+```
