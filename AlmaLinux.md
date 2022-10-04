@@ -3,7 +3,7 @@ Root komento: Su -
 
 
 The pwd (print working directory) command tells you what directory you're currently in. From there, the ls (list) command shows you what's in that (or any other) directory:
-'''
+''
 $ pwd
 /home/seth
 $ ls
@@ -17,5 +17,5 @@ Documents
 Music
 people
 Pictures
-Public '''
+Public ''
 
