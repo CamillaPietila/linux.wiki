@@ -35,3 +35,5 @@ crossfade.sh
 fop
 normy.sh
 ```
+
+.bash_history
