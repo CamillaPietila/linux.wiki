@@ -1,3 +1,4 @@
+´´´
 ## Asennetaan aputyökaluja
 dnf -y install nano wget net-tools dnf curl unzip vim yum-utils
 
@@ -106,3 +107,4 @@ nano /etc/httpd/conf.d/osT.conf
 </VirtualHost>
 ----
 
+´´´
